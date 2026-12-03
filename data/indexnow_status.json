@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 17:58:19",
+  "timestamp": "2026-12-03 21:56:51",
   "key": "e89f2a41bc7d45e0892a5b6c3d1f8e90",
   "submitted_urls": 17,
   "results": [
@@ -7,7 +7,7 @@
       "endpoint": "IndexNow Global Engine",
       "url": "https://api.indexnow.org/indexnow",
       "status_code": 200,
-      "latency": 676,
+      "latency": 1205,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     },
@@ -15,7 +15,7 @@
       "endpoint": "Microsoft Bing IndexNow",
       "url": "https://www.bing.com/indexnow",
       "status_code": 200,
-      "latency": 547,
+      "latency": 539,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     }
@@ -24,30 +24,30 @@
     {
       "engine": "Google Ping",
       "status_code": 404,
-      "latency": 227,
+      "latency": 256,
       "success": false
     },
     {
       "engine": "Bing Ping",
       "status_code": 410,
-      "latency": 95,
+      "latency": 73,
       "success": false
     }
   ],
   "tier2_latest": {
-    "title": "Bức Tranh Bất Động Sản Sa Pa 2026: Đòn Bẩy Hạ Tầng & Dòng Tiền Du Lịch Bứt Phá",
-    "url": "https://telegra.ph/Bức-Tranh-Bất-Động-Sản-Sa-Pa-2026-Đòn-Bẩy-Hạ-Tầng--Dòng-Tiền-Du-Lịch-Bứt-Phá-12-02",
+    "title": "Tối Ưu Chi Phí Nhân Sự & Biểu Thuế Thu Nhập Cá Nhân 2026 Cho Doanh Nghiệp Trẻ",
+    "url": "https://telegra.ph/Tối-Ưu-Chi-Phí-Nhân-Sự--Biểu-Thuế-Thu-Nhập-Cá-Nhân-2026-Cho-Doanh-Nghiệp-Trẻ-12-03",
     "target_satellites": [
       {
-        "name": "GitHub Pages (BĐS Sa Pa)",
-        "url": "https://nguyenhaithttsapa-rgb.github.io/batdongsan-sapa-review/"
+        "name": "Vercel Cloud (Mùa Vàng)",
+        "url": "https://sapa-travel-experience.vercel.app/"
       },
       {
-        "name": "GitHub Pages 2 (Nhà Đất Lào Cai)",
-        "url": "https://nguyenhaithttsapa-rgb.github.io/nhadatlaocai-review/"
+        "name": "Netlify Global (Ecolodge)",
+        "url": "https://sapa-travel-experience.netlify.app/"
       }
     ],
-    "published_at": "2026-12-02 17:58:16",
+    "published_at": "2026-12-03 21:56:49",
     "platform": "Telegra.ph (Telegram API - DA 91)"
   }
 }
