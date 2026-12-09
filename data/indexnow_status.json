@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08 07:59:11",
+  "timestamp": "2026-12-09 07:25:29",
   "key": "e89f2a41bc7d45e0892a5b6c3d1f8e90",
   "submitted_urls": 17,
   "results": [
@@ -7,7 +7,7 @@
       "endpoint": "IndexNow Global Engine",
       "url": "https://api.indexnow.org/indexnow",
       "status_code": 200,
-      "latency": 3060,
+      "latency": 637,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     },
@@ -15,7 +15,7 @@
       "endpoint": "Microsoft Bing IndexNow",
       "url": "https://www.bing.com/indexnow",
       "status_code": 200,
-      "latency": 402,
+      "latency": 512,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     }
@@ -24,19 +24,19 @@
     {
       "engine": "Google Ping",
       "status_code": 404,
-      "latency": 89,
+      "latency": 94,
       "success": false
     },
     {
       "engine": "Bing Ping",
       "status_code": 410,
-      "latency": 27,
+      "latency": 34,
       "success": false
     }
   ],
   "tier2_latest": {
     "title": "Bùng Nổ Thanh Toán Mã VietQR & Chuyển Đổi Số Cho Các Cửa Hàng Kinh Doanh 2026",
-    "url": "https://telegra.ph/Bùng-Nổ-Thanh-Toán-Mã-VietQR--Chuyển-Đổi-Số-Cho-Các-Cửa-Hàng-Kinh-Doanh-2026-12-08",
+    "url": "https://telegra.ph/Bùng-Nổ-Thanh-Toán-Mã-VietQR--Chuyển-Đổi-Số-Cho-Các-Cửa-Hàng-Kinh-Doanh-2026-12-09",
     "target_satellites": [
       {
         "name": "GitHub Pages (Nhà Đất Lào Cai)",
@@ -47,7 +47,7 @@
         "url": "https://newsvetinh--laocaiview.replit.app"
       }
     ],
-    "published_at": "2026-12-08 07:59:06",
+    "published_at": "2026-12-09 07:25:28",
     "platform": "Telegra.ph (Telegram API - DA 91)"
   }
 }
