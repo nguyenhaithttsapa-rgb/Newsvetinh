@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12 12:04:46",
+  "timestamp": "2026-12-13 09:52:47",
   "key": "e89f2a41bc7d45e0892a5b6c3d1f8e90",
   "submitted_urls": 17,
   "results": [
@@ -7,7 +7,7 @@
       "endpoint": "IndexNow Global Engine",
       "url": "https://api.indexnow.org/indexnow",
       "status_code": 200,
-      "latency": 1145,
+      "latency": 1330,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     },
@@ -15,7 +15,7 @@
       "endpoint": "Microsoft Bing IndexNow",
       "url": "https://www.bing.com/indexnow",
       "status_code": 200,
-      "latency": 409,
+      "latency": 523,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     }
@@ -24,30 +24,30 @@
     {
       "engine": "Google Ping",
       "status_code": 404,
-      "latency": 135,
+      "latency": 114,
       "success": false
     },
     {
       "engine": "Bing Ping",
       "status_code": 410,
-      "latency": 28,
+      "latency": 88,
       "success": false
     }
   ],
   "tier2_latest": {
-    "title": "Sức Hút Hoạt Hình 3D Tiên Hiệp: Đột Phá Đồ Họa Unreal Engine & Cốt Truyện Kinh Điển",
-    "url": "https://telegra.ph/Sức-Hút-Hoạt-Hình-3D-Tiên-Hiệp-Đột-Phá-Đồ-Họa-Unreal-Engine--Cốt-Truyện-Kinh-Điển-12-12",
+    "title": "Bức Tranh Bất Động Sản Sa Pa 2026: Đòn Bẩy Hạ Tầng & Dòng Tiền Du Lịch Bứt Phá",
+    "url": "https://telegra.ph/Bức-Tranh-Bất-Động-Sản-Sa-Pa-2026-Đòn-Bẩy-Hạ-Tầng--Dòng-Tiền-Du-Lịch-Bứt-Phá-12-13",
     "target_satellites": [
       {
-        "name": "Replit Engine (Hub)",
-        "url": "https://newsvetinh--laocaiview.replit.app"
+        "name": "GitHub Pages (BĐS Sa Pa)",
+        "url": "https://nguyenhaithttsapa-rgb.github.io/batdongsan-sapa-review/"
       },
       {
-        "name": "Deno Deploy (Săn Mây)",
-        "url": "https://sapa-photospots.nguyenhaithttsapa-rgb.deno.net/"
+        "name": "GitHub Pages 2 (Nhà Đất Lào Cai)",
+        "url": "https://nguyenhaithttsapa-rgb.github.io/nhadatlaocai-review/"
       }
     ],
-    "published_at": "2026-12-12 12:04:44",
+    "published_at": "2026-12-13 09:52:45",
     "platform": "Telegra.ph (Telegram API - DA 91)"
   }
 }
