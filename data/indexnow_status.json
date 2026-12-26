@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25 02:52:17",
+  "timestamp": "2026-12-26 02:42:54",
   "key": "e89f2a41bc7d45e0892a5b6c3d1f8e90",
   "submitted_urls": 17,
   "results": [
@@ -7,7 +7,7 @@
       "endpoint": "IndexNow Global Engine",
       "url": "https://api.indexnow.org/indexnow",
       "status_code": 200,
-      "latency": 1587,
+      "latency": 1253,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     },
@@ -15,7 +15,7 @@
       "endpoint": "Microsoft Bing IndexNow",
       "url": "https://www.bing.com/indexnow",
       "status_code": 200,
-      "latency": 442,
+      "latency": 601,
       "success": true,
       "message": "Đã tiếp nhận yêu cầu lập chỉ mục tức thì (200/202)"
     }
@@ -24,7 +24,7 @@
     {
       "engine": "Google Ping",
       "status_code": 404,
-      "latency": 70,
+      "latency": 204,
       "success": false
     },
     {
@@ -36,7 +36,7 @@
   ],
   "tier2_latest": {
     "title": "Top Tọa Độ Săn Mây Đẹp Như Tranh Vẽ & Góc Check-in Sống Ảo Triệu View Sa Pa",
-    "url": "https://telegra.ph/Top-Tọa-Độ-Săn-Mây-Đẹp-Như-Tranh-Vẽ--Góc-Check-in-Sống-Ảo-Triệu-View-Sa-Pa-12-25",
+    "url": "https://telegra.ph/Top-Tọa-Độ-Săn-Mây-Đẹp-Như-Tranh-Vẽ--Góc-Check-in-Sống-Ảo-Triệu-View-Sa-Pa-12-26",
     "target_satellites": [
       {
         "name": "Deno Deploy (Săn Mây)",
@@ -47,7 +47,7 @@
         "url": "https://sapa-travel-experience.vercel.app/"
       }
     ],
-    "published_at": "2026-12-25 02:52:14",
+    "published_at": "2026-12-26 02:42:51",
     "platform": "Telegra.ph (Telegram API - DA 91)"
   }
 }
